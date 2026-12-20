@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Flexbox 導覽列</title>
+    <title>Flexi 咖啡選品</title>
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
@@ -17,5 +17,59 @@
         <a href="#contact">聯絡我們</a>
       </nav>
     </header>
+    <main>
+      <section class="featured-products" aria-labelledby="featured-title">
+        <div class="section-heading">
+          <p class="eyebrow">FRESHLY SELECTED</p>
+          <h1 id="featured-title">精選咖啡</h1>
+          <p>從日常手沖到濃郁義式，找到你的每日好咖啡。</p>
+        </div>
+        <article class="product-card">
+          <div class="product-visual product-visual--sunrise" aria-hidden="true">
+            <span>☕</span>
+            <p>FLEXI<br>COFFEE</p>
+          </div>
+          <div class="product-info">
+            <p class="product-type">淺焙・衣索比亞</p>
+            <h2>晨光花語</h2>
+            <p class="product-description">柑橘與茉莉花香，明亮清爽的果酸尾韻。</p>
+            <div class="product-footer">
+              <span class="product-price">NT$ 420</span>
+              <a href="#contact" aria-label="了解晨光花語">了解商品 <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-visual product-visual--forest" aria-hidden="true">
+            <span>☕</span>
+            <p>FLEXI<br>COFFEE</p>
+          </div>
+          <div class="product-info">
+            <p class="product-type">中焙・哥倫比亞</p>
+            <h2>山林可可</h2>
+            <p class="product-description">甜熟莓果交織黑巧克力，口感圓潤平衡。</p>
+            <div class="product-footer">
+              <span class="product-price">NT$ 380</span>
+              <a href="#contact" aria-label="了解山林可可">了解商品 <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-visual product-visual--dusk" aria-hidden="true">
+            <span>☕</span>
+            <p>FLEXI<br>COFFEE</p>
+          </div>
+          <div class="product-info">
+            <p class="product-type">深焙・瓜地馬拉</p>
+            <h2>暮色堅果</h2>
+            <p class="product-description">烘烤堅果與焦糖香氣，濃厚順口不苦澀。</p>
+            <div class="product-footer">
+              <span class="product-price">NT$ 400</span>
+              <a href="#contact" aria-label="了解暮色堅果">了解商品 <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
   </body>
 </html>
